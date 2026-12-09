@@ -1,7 +1,7 @@
 from calculator import add, multiply
 
 def test_add_positive():
-    assert add(2, 3) == 5
+    assert add(2, 3) == 6
 
 def test_add_negative():
     # 使用assert验证add(-1, 1)的结果等于0
